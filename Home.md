@@ -1,1 +1,1 @@
-Welcome to the whiteface wiki!
+Welcome to the Whiteface wiki!
