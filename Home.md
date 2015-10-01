@@ -1,5 +1,5 @@
 Whiteface is a service that allows you to easily share and consume feeds of threat intelligence using a RESTful API and JSON. 
 
-1. [Explore]()
-1. [Features]()
-1. [Submit an issue](/csirtgadgets/whiteface/Issues/new)
+1. [Explore](/csirtgadgets/whiteface/wiki/explore)
+1. [Features](/csirtgadgets/whiteface/wiki/features)
+1. [Submit an Issue](/csirtgadgets/whiteface/Issues/new)
