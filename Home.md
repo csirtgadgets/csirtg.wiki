@@ -2,4 +2,4 @@ Whiteface is a service that allows you to easily share and consume feeds of thre
 
 1. [Explore](/csirtgadgets/whiteface/wiki/explore)
 1. [Features](/csirtgadgets/whiteface/wiki/features)
-1. [Submit an Issue](/csirtgadgets/whiteface/Issues/new)
+1. [Submit an Issue](/csirtgadgets/whiteface/issues/new)
