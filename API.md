@@ -45,7 +45,20 @@ $ curl https://whiteface.csirtgadgets.com/api
 ```
 
 # Parameters
-Many API methods take optional parameters. For GET requests, any parameters not specified as a segment in the path can be passed as an HTTP query string parameter:
+Many API methods take optional parameters. 
+
+Name|Type|Limit|Description
+----|----|-----|-----------
+thing|string|255 characters|(ipv4, ipv6, fqdn, url, email)
+otype|string|255 characters|(ipv4, ipv6, fqdn, url, email)
+portlist|string|255 characters|Hyphenated or comma separated list of ports
+firsttime|datetime||Format: YYYY-MM-DDTHH:MM:SSZ
+lasttime|datetime||Format: YYYY-MM-DDTHH:MM:SSZ
+protocol|integer||6 or 17
+tag_list?|string|255 characters|
+application|string|255 characters|Comma separated list of one word tags)
+
+For GET requests, any parameters not specified as a segment in the path can be passed as an HTTP query string parameter:
 
 ```bash
 $ curl -H ... -i "https://whiteface.csirtgadgets.com/api/search?q=example.com&limit=5"
