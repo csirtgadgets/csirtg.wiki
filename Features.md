@@ -10,7 +10,7 @@ Explore the OSINT data repositories by the following:
 
 ### Search
 
-Search Whiteface OSTIN data repos for observables [ipv4, ipv6, fqdn, uri, email]
+Search Whiteface OSTIN data repositories for observables [ipv4, ipv6, fqdn, uri, email]
 
 ### Create
 
