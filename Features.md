@@ -4,13 +4,13 @@ _Note: Explore is the only feature you can access unauthenticated_
 
 Explore the OSINT data repositories by the following:
 
-* Tag Cloud - [Explore](https://whiteface.csirtgadgets.com/explore) OSINT data repositories
-* User - OSINT data repositories
-* Feed Name - OSINT data repositories by name
+* [Tag Cloud](https://whiteface.csirtgadgets.com/explore) - Browse feeds by tag cloud
+* User - Browse feeds by user
+* Feed Name - Browse feeds by feed name
 
 ### Search
 
-Search Whiteface OSTIN data repositories for observables [ipv4, ipv6, fqdn, uri, email]
+Search search OSINT feeds for an observable: [ipv4, ipv6, fqdn, uri, email]
 
 ### Create
 
