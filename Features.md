@@ -1,16 +1,17 @@
 # WhiteFace Web Interface
-_Note: Explore is the only feature you can access unauthenticated_
+
 ### Explore
 
 Explore the OSINT data repositories by the following:
 
 * [Tag Cloud](https://whiteface.csirtgadgets.com/explore) - Browse feeds by tag cloud
-* User - Browse feeds by user
-* Feed Name - Browse feeds by feed name
+* Feed Name - Browse a [feed](https://whiteface.csirtgadgets.com/users/wes/feeds/scanners) by feed name
+* Observable - View an [observable](https://whiteface.csirtgadgets.com/search?page=2&q=95.215.9.222) with comments
+* User - Browse feeds by user [1]
 
 ### Search
 
-Search search OSINT feeds for an observable: [ipv4, ipv6, fqdn, uri, email]
+Search search OSINT feeds for an observable: [ipv4, ipv6, fqdn, uri, email] [1]
 
 ### Create
 
@@ -23,3 +24,5 @@ Here is a list of things you can create within the Web Interface:
 * A comment on an observable [ipv4, ipv6, fqdn, uri, email]
 
 # Python SDK and Command Line Interface
+
+\[1\] (requires user account)
