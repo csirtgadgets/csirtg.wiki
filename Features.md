@@ -6,7 +6,7 @@ Explore the OSINT data repositories by the following:
 
 * [Tag Cloud](https://whiteface.csirtgadgets.com/explore) - Browse feeds by tag cloud
 * Feed Name - Browse a [feed](https://whiteface.csirtgadgets.com/users/wes/feeds/scanners) by feed name
-* Observable - View an [observable](https://whiteface.csirtgadgets.com/search?page=2&q=95.215.9.222) with comments
+* Observable - View an [observable](https://whiteface.csirtgadgets.com/search?q=95.215.9.222) with comments
 * User - Browse feeds by user [1]
 
 ### Search
