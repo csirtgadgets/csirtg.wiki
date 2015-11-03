@@ -26,11 +26,9 @@ Here is a list of things you can create within the Web Interface whiled logged i
 
 # Whiteface API
 
-_The following features require a user account and corresponding API token._
-
 ### Search
 
-
+[Search](https://github.com/csirtgadgets/whiteface/wiki/API#search) for an observable [ipv4, ipv6, fqdn, uri, email]
 
 ### Feed
 
