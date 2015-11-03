@@ -11,8 +11,15 @@ Explore the OSINT data repositories by the following:
 ### Search
 
 Search Whiteface OSTIN data repos for observables [ipv4, ipv6, fqdn, uri, email]
- 
 
-# Command Line Interface
+### Create
 
-# API
+Here is a list of things you can create within the Web Interface:
+
+* User accounts
+* API tokens
+* Prefixes
+* Feeds (data repositories)
+* A comment on an observable [ipv4, ipv6, fqdn, uri, email]
+
+# Python SDK and Command Line Interface
