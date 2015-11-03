@@ -4,4 +4,4 @@
 1. [SDK](https://github.com/csirtgadgets/py-whitefacesdk)
 1. [Explore](/csirtgadgets/whiteface/wiki/explore)
 1. [Features](/csirtgadgets/whiteface/wiki/features)
-1. [Submit an Issue](/csirtgadgets/whiteface/issues/new)
+1. [Submit an GitHub Issue](/csirtgadgets/whiteface/issues/new)
