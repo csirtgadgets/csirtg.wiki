@@ -28,7 +28,7 @@ Here is a list of things you can create within the Web Interface whiled logged i
 
 ### Search
 
-[Search](https://github.com/csirtgadgets/whiteface/wiki/API#search) for an observable [ipv4, ipv6, fqdn, uri, email]
+* [Search](https://github.com/csirtgadgets/whiteface/wiki/API#search) for an observable [ipv4, ipv6, fqdn, uri, email]
 
 ### Feed
 
