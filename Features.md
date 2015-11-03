@@ -25,4 +25,12 @@ Here is a list of things you can create within the Web Interface whiled logged i
 
 # Python SDK and Command Line Interface
 
+_The following features require a user account and corresponding API token._
+
+### Search
+
+### Feed
+
+### Create
+
 \[1\] (requires user account)
