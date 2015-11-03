@@ -11,7 +11,8 @@ Explore the OSINT data repositories by the following:
 
 ### Search
 
-Search search OSINT feeds for an observable: [ipv4, ipv6, fqdn, uri, email] [1]
+* Search search OSINT feeds for an observable: [ipv4, ipv6, fqdn, uri, email] [1]
+* Download search results as a CSV file
 
 ### Create
 
