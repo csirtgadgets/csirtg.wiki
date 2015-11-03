@@ -44,6 +44,8 @@ Here is a list of things you can create within the Web Interface:
 
 # Python SDK
 
+**To be completed**
+
 # Python CLI
 
 ### Search
