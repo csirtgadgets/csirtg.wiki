@@ -16,7 +16,7 @@ Explore the OSINT data repositories by the following:
 
 ### Create
 
-Here is a list of things you can create within the Web Interface whiled logged in:
+Here is a list of things you can create within the Web Interface:
 
 * User accounts
 * API tokens
