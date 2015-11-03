@@ -44,9 +44,6 @@ Here is a list of things you can create within the Web Interface:
 
 # Python CLI
 
-```$ wf --user wes --feed spyeye```
-
-
 ### Search
 
  * Search for an observable
@@ -54,6 +51,13 @@ Here is a list of things you can create within the Web Interface:
   ```wf --search badsite.com```
 
 ### Feed
+
+ * Get a list of feeds by user
+ 
+  ```wf --user wes --feeds```
+ * Get a feed by name
+
+  ```$ wf --user wes --feed scanners```
 
 ### Create
 
