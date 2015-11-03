@@ -15,7 +15,7 @@ Search search OSINT feeds for an observable: [ipv4, ipv6, fqdn, uri, email] [1]
 
 ### Create
 
-Here is a list of things you can create within the Web Interface:
+Here is a list of things you can create within the Web Interface whiled logged in:
 
 * User accounts
 * API tokens
