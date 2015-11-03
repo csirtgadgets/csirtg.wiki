@@ -32,7 +32,12 @@ Here is a list of things you can create within the Web Interface whiled logged i
 
 ### Feed
 
+* Get a [list of feeds](https://github.com/csirtgadgets/whiteface/wiki/API#list-feeds) by user
+* Get a [feed](https://github.com/csirtgadgets/whiteface/wiki/API#get-feed) by name
+
 ### Create
+
+* [Create](https://github.com/csirtgadgets/whiteface/wiki/API#create-feed) a new feed
 
 # Python SDK
 
