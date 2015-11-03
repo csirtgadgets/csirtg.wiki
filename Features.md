@@ -22,7 +22,7 @@ Here is a list of things you can create within the Web Interface:
 * API tokens
 * Prefixes
 * Feeds (data repositories)
-* A comment on an observable [ipv4, ipv6, fqdn, uri, email]
+* A comment on an observable
 
 # Whiteface API
 
