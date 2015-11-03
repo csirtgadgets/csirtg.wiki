@@ -105,7 +105,7 @@ $ curl https://whiteface.csirtgadgets.com/api/search?q=example.com
 ```
 
 ## Feeds
-### Index
+### List Feeds
 ```bash
 $ curl https://whiteface.csirtgadgets.com/api/users/wes/feeds
 ```
@@ -127,7 +127,7 @@ $ curl https://whiteface.csirtgadgets.com/api/users/wes/feeds
 ]
 ```
 
-### Show
+### Get Feed
 ```bash
 $ curl https://whiteface.csirtgadgets.com/api/users/wes/feeds/scanners
 ```
@@ -167,7 +167,7 @@ $ curl https://whiteface.csirtgadgets.com/api/users/wes/feeds/scanners
 }
 ```
 
-### Create
+### Create Feed
 ```bash
 $ curl -XPOST -H "Content-Type: application/json" https://whiteface.csirtgadgets.com/api/users/wes/feeds -d '{"feed": { "name": "spyeye", "description": "spyeye bad" } }'
 ```
