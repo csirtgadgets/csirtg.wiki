@@ -24,14 +24,20 @@ Here is a list of things you can create within the Web Interface whiled logged i
 * Feeds (data repositories)
 * A comment on an observable [ipv4, ipv6, fqdn, uri, email]
 
-# Python SDK and Command Line Interface
+# Whiteface API
 
 _The following features require a user account and corresponding API token._
 
 ### Search
 
+
+
 ### Feed
 
 ### Create
+
+# Python SDK
+
+# Python CLI
 
 \[1\] (requires user account)
