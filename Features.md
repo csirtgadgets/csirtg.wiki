@@ -38,9 +38,30 @@ Here is a list of things you can create within the Web Interface:
 ### Create
 
 * [Create](https://github.com/csirtgadgets/whiteface/wiki/API#create-feed) a new feed
+* Create a new observable
 
 # Python SDK
 
 # Python CLI
+
+```$ wf --user wes --feed spyeye```
+
+
+### Search
+
+ * Search for an observable
+
+  ```wf --search badsite.com```
+
+### Feed
+
+### Create
+
+ * Create a new feed
+  
+  ```$ wf --user wes --feed-create zeus```
+ * Create a new observable
+
+  ```$ wf --user wes --feed zeus --observable-create --thing badsite.com --tags zeus,bot --comment 'this is bad'```
 
 \[1\] (requires user account)
