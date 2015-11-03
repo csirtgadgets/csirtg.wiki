@@ -9,6 +9,8 @@ Explore the OSINT data repositories by the following:
 * Observable - View an [observable](https://whiteface.csirtgadgets.com/search?q=95.215.9.222) with comments
 * User - Browse feeds by user [1]
 
+_\[1\] (requires user account)_
+
 ### Search
 
 * Search search OSINT feeds for an observable: [ipv4, ipv6, fqdn, uri, email]
@@ -67,5 +69,3 @@ Here is a list of things you can create within the Web Interface:
  * Create a new observable
 
   ```$ wf --user wes --feed zeus --observable-create --thing badsite.com --tags zeus,bot --comment 'this is bad'```
-
-\[1\] (requires user account)
