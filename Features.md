@@ -52,22 +52,32 @@ Here is a list of things you can create within the Web Interface:
 
  * Search for an observable
 
-  ```wf --search badsite.com```
+ ```
+wf --search badsite.com
+ ```
 
 ### Feed
 
  * Get a list of feeds by user
- 
-  ```wf --user wes --feeds```
+
+ ```
+wf --user wes --feeds
+ ```
  * Get a feed by name
 
-  ```$ wf --user wes --feed scanners```
+ ```
+$ wf --user wes --feed scanners
+ ```
 
 ### Create
 
  * Create a new feed
-  
-  ```$ wf --user wes --feed-create zeus```
+
+ ```
+$ wf --user wes --feed-create zeus
+ ```
  * Create a new observable
 
-  ```$ wf --user wes --feed zeus --observable-create --thing badsite.com --tags zeus,bot --comment 'this is bad'```
+ ```
+$ wf --user wes --feed zeus --observable-create --thing badsite.com --tags zeus,bot --comment 'this is bad'
+ ```
