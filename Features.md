@@ -52,7 +52,7 @@ Here is a list of things you can create within the Web Interface:
 
  * Search for an observable
 
- ```
+ ```bash
 wf --search badsite.com
  ```
 
@@ -60,12 +60,12 @@ wf --search badsite.com
 
  * Get a list of feeds by user
 
- ```
+ ```bash
 wf --user wes --feeds
  ```
  * Get a feed by name
 
- ```
+ ```bash
 $ wf --user wes --feed scanners
  ```
 
@@ -73,11 +73,11 @@ $ wf --user wes --feed scanners
 
  * Create a new feed
 
- ```
+ ```bash
 $ wf --user wes --feed-create zeus
  ```
  * Create a new observable
 
- ```
+ ```bash
 $ wf --user wes --feed zeus --observable-create --thing badsite.com --tags zeus,bot --comment 'this is bad'
  ```
