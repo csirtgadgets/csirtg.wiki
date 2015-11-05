@@ -5,4 +5,4 @@
 1. [API](API)
 1. [SDK](https://github.com/csirtgadgets/py-whitefacesdk)
 1. [Submit an GitHub Issue](/csirtgadgets/whiteface/issues/new)
-1. [Explore](/csirtgadgets/whiteface/wiki/explore)
+1. [Submitting data](/csirtgadgets/whiteface/wiki/Submitting-data)
