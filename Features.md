@@ -44,7 +44,7 @@ Here is a list of things you can create within the Web Interface:
 ### Create
 
 * [Create](https://github.com/csirtgadgets/whiteface/wiki/API#create-feed) a new feed
-* Create a new observable
+* [Create](https://github.com/csirtgadgets/whiteface/wiki/API#create) a new observable
 
 # Python SDK
 
