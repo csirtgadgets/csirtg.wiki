@@ -24,6 +24,10 @@ Here is a list of things you can create within the Web Interface:
 * API tokens
 * Prefixes
 * Feeds (data repositories)
+ * Public
+ * Private
+  * Query-able - can be queried publicly but not pulled as a feed
+  * Make public after 1,2,3,7 days
 * A comment on an observable
 
 # Whiteface API
@@ -44,40 +48,4 @@ Here is a list of things you can create within the Web Interface:
 
 # Python SDK
 
-**To be completed**
-
-# Python CLI
-
-### Search
-
- * Search for an observable
-
- ```bash
-wf --search badsite.com
- ```
-
-### Feed
-
- * Get a list of feeds by user
-
- ```bash
-wf --user wes --feeds
- ```
- * Get a feed by name
-
- ```bash
-$ wf --user wes --feed scanners
- ```
-
-### Create
-
- * Create a new feed
-
- ```bash
-$ wf --user wes --feed-create zeus
- ```
- * Create a new observable
-
- ```bash
-$ wf --user wes --feed zeus --observable-create --thing badsite.com --tags zeus,bot --comment 'this is bad'
- ```
+See the [README](https://github.com/csirtgadgets/py-whitefacesdk/blob/master/README.md) or the [SDK doc](http://py-whitefacesdk.readthedocs.org/en/latest/)
