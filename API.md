@@ -183,7 +183,7 @@ $ curl -XPOST -H "Content-Type: application/json" https://whiteface.csirtgadgets
       "name": "CC BY-SA 4.0",
       "url": "http://creativecommons.org/licenses/by-sa/4.0/"
     },
-    "observables": [
+    "indicators": [
 
     ],
     "user": "wes"
@@ -194,7 +194,7 @@ $ curl -XPOST -H "Content-Type: application/json" https://whiteface.csirtgadgets
 ## Indicators
 ### Create
 ```bash
-$ curl -XPOST -H "Content-Type: application/json" https://whiteface.csirtgadgets.com/api/users/wes/feeds/zeus/observables -d '{"observable": { "thing": "badsite.com" }, "tags": ["zeus","bot"], "comment": "this will pwn you!" }'
+$ curl -XPOST -H "Content-Type: application/json" https://whiteface.csirtgadgets.com/api/users/wes/feeds/zeus/indicators -d '{"indicator": { "thing": "badsite.com" }, "tags": ["zeus","bot"], "comment": "this will pwn you!" }'
 ```
 
 ```json
