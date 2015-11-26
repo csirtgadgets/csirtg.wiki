@@ -67,7 +67,7 @@ $ curl -H ... -i "https://whiteface.csirtgadgets.com/api/search?q=example.com&li
 For POST/PUT requests, parameters not included in the URL should be encoded as JSON with a Content-Type of ‘application/json’:
 
 ```bash
-$ curl -XPOST -H "Content-Type: application/json" http://whiteface.csirtgadgets.com/api/users/wes/feeds/zeus/observables -d '{"observable": { "thing": "badsite.com" }, "tags": ["zeus","bot"], "comment": "this will pwn you!" }'
+$ curl -XPOST -H "Content-Type: application/json" http://whiteface.csirtgadgets.com/api/users/wes/feeds/zeus/indicators -d '{"indicator": { "thing": "badsite.com" }, "tags": ["zeus","bot"], "comment": "this will pwn you!" }'
 ```
 
 ## Search
@@ -77,7 +77,7 @@ $ curl https://whiteface.csirtgadgets.com/api/search?q=example.com
 ```json
 [
   {
-    "observable": {
+    "indicator": {
       "id": 50242,
       "thing": "example.com",
       "portlist": null,
@@ -143,9 +143,9 @@ $ curl https://whiteface.csirtgadgets.com/api/users/wes/feeds/scanners
       "name": "CC BY-SA 4.0",
       "url": "http://creativecommons.org/licenses/by-sa/4.0/"
     },
-    "observables": [
+    "indicators": [
       {
-        "observable": {
+        "indicator": {
           "id": 50340,
           "thing": "1.2.3.4",
           "portlist": "22",
@@ -191,7 +191,7 @@ $ curl -XPOST -H "Content-Type: application/json" https://whiteface.csirtgadgets
 }
 ```
 
-## Observables
+## Indicators
 ### Create
 ```bash
 $ curl -XPOST -H "Content-Type: application/json" https://whiteface.csirtgadgets.com/api/users/wes/feeds/zeus/observables -d '{"observable": { "thing": "badsite.com" }, "tags": ["zeus","bot"], "comment": "this will pwn you!" }'
@@ -199,7 +199,7 @@ $ curl -XPOST -H "Content-Type: application/json" https://whiteface.csirtgadgets
 
 ```json
 {
-  "observable": {
+  "indicator": {
     "id": 50347,
     "thing": "badsite.com",
     "portlist": null,
@@ -226,7 +226,7 @@ $ curl -XPOST -H "Content-Type: application/json" https://whiteface.csirtgadgets
     ],
     "feed": "spyeye",
     "user": "wes",
-    "location": "https://whiteface.csirtgadgets.com/api/users/wes/feeds/spyeye/observables/50347"
+    "location": "https://whiteface.csirtgadgets.com/api/users/wes/feeds/spyeye/indicators/50347"
   }
 }
 ```
