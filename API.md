@@ -51,7 +51,8 @@ Name|Type|Limit|Description
 ----|----|-----|-----------
 thing|string|255 characters|(ipv4, ipv6, fqdn, url, email)
 otype|string|255 characters|(ipv4, ipv6, fqdn, url, email)
-portlist|string|255 characters|Hyphenated or comma separated list of ports
+portlist|string|255 characters|Hyphenated or comma separated list of destination ports
+portlist_src|string|255 characters|Hyphenated or comma separated list of source ports
 firsttime|datetime||Format: YYYY-MM-DDTHH:MM:SSZ
 lasttime|datetime||Format: YYYY-MM-DDTHH:MM:SSZ
 protocol|integer||6 or 17
