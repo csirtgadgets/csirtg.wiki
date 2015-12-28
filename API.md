@@ -58,6 +58,7 @@ lasttime|datetime||Format: YYYY-MM-DDTHH:MM:SSZ
 protocol|integer||6 or 17
 tags|string|255 characters|Comma separated list of one word tags
 application|string|255 characters|Comma separated list of one word tags
+description|string|255 characters|String
 
 For GET requests, any parameters not specified as a segment in the path can be passed as an HTTP query string parameter:
 
