@@ -13,7 +13,7 @@ _\[1\] (requires user account)_
 
 ### Search
 
-* Search search OSINT feeds for an observable: [ipv4, ipv6, fqdn, uri, email]
+* Search OSINT feeds for an observable: [ipv4, ipv6, fqdn, uri, email]
 * Download search results as a CSV file
 
 ### Create
