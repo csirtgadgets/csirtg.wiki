@@ -50,11 +50,11 @@ Many API methods take optional parameters.
 Name|Type|Limit|Description
 ----|----|-----|-----------
 thing|string|255 characters|(ipv4, ipv6, fqdn, url, email)
-otype|string|255 characters|(ipv4, ipv6, fqdn, url, email)
+itype|string|255 characters|(ipv4, ipv6, fqdn, url, email)
 portlist|string|255 characters|Hyphenated or comma separated list of destination ports
 portlist_src|string|255 characters|Hyphenated or comma separated list of source ports
 firsttime|datetime||Format: YYYY-MM-DDTHH:MM:SSZ
-lasttime|datetime||Format: YYYY-MM-DDTHH:MM:SSZ
+lasttime|datetime||Format: YYYY-MM-DDTHH:MM:SSZ or Integer (ie: 3 for "greater than or equal to 3 days ago")
 protocol|integer||6 or 17
 tags|string|255 characters|Comma separated list of one word tags
 application|string|255 characters|Comma separated list of one word tags
