@@ -1,12 +1,12 @@
-# WhiteFace Web Interface
+# CSIRTG Web Interface
 
 ### Explore
 
 Explore the OSINT data repositories by the following:
 
-* [Tag Cloud](https://whiteface.csirtgadgets.com/explore) - Browse feeds by tag cloud
-* Feed Name - Browse a [feed](https://whiteface.csirtgadgets.com/users/wes/feeds/scanners) by feed name
-* Observable - View an [observable](https://whiteface.csirtgadgets.com/search?q=95.215.9.222) with comments
+* [Tag Cloud](https://csirtg.io/explore) - Browse feeds by tag cloud
+* Feed Name - Browse a [feed](https://csirtg.io/users/wes/feeds/scanners) by feed name
+* Indicator - View an [indicator](https://csirtg.io/search?q=95.215.9.222) with comments
 * User - Browse feeds by user [1]
 
 _\[1\] (requires user account)_
@@ -30,22 +30,22 @@ Here is a list of things you can create within the Web Interface:
   * Make public after 1,2,3,7 days
 * A comment on an observable
 
-# Whiteface API
+# CSIRTG API
 
 ### Search
 
-* [Search](https://github.com/csirtgadgets/whiteface/wiki/API#search) for an observable [ipv4, ipv6, fqdn, uri, email]
+* [Search](https://github.com/csirtgadgets/csirtg/wiki/API#search) for an indicator [ipv4, ipv6, fqdn, uri, email]
 
 ### Feed
 
-* Get a [list of feeds](https://github.com/csirtgadgets/whiteface/wiki/API#list-feeds) by user
-* Get a [feed](https://github.com/csirtgadgets/whiteface/wiki/API#get-feed) by name
+* Get a [list of feeds](https://github.com/csirtgadgets/csirtg/wiki/API#list-feeds) by user
+* Get a [feed](https://github.com/csirtgadgets/csirtg/wiki/API#get-feed) by name
 
 ### Create
 
-* [Create](https://github.com/csirtgadgets/whiteface/wiki/API#create-feed) a new feed
-* [Create](https://github.com/csirtgadgets/whiteface/wiki/API#create) a new observable
+* [Create](https://github.com/csirtgadgets/csirtg/wiki/API#create-feed) a new feed
+* [Create](https://github.com/csirtgadgets/csirtg/wiki/API#create) a new observable
 
 # Python SDK
 
-See the [README](https://github.com/csirtgadgets/py-whitefacesdk/blob/master/README.md) or the [SDK doc](http://py-whitefacesdk.readthedocs.org/en/latest/)
+See the [README](https://github.com/csirtgadgets/py-csirtgsdk/blob/master/README.md) or the [SDK doc](http://py-csirtgsdk.readthedocs.org/en/latest/)
