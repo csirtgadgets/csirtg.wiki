@@ -1,6 +1,6 @@
 # Overview
 
-This describes the resources that make up the WhiteFace API. If you have any problems or requests please [log an issue](https://github.com/csirtgadgets/whiteface-api/issues)
+This describes the resources that make up the CSIRTG API. If you have any problems or requests please [log an issue](https://github.com/csirtgadgets/csirtgio/issues)
 
 # Rate Limiting
 
@@ -13,18 +13,18 @@ X-Ratelimit-Period: day
 ```
 
 # Current SDKs
-The current SDKs can be found [here](https://github.com/csirtgadgets?query=-whitefacesdk).
+The current SDKs can be found [here](https://github.com/csirtgadgets?query=-csirtgsdk).
 
 # Current Version
 By default, all requests receive the **v0** of the API. We encourage you to explicitly request this version via the `Accept` header.
 
-    Accept: application/vnd.whiteface.v0
+    Accept: application/vnd.csirtg.v0
 
 
 # Authorization
 
 ```bash
-$ curl -H "Accept: application/vnd.whiteface.v0" -H "Authorization: Token token=646cc6d029998c702f1a377260e5f6a0" https://whiteface.csirtgadgets.com/api
+$ curl -H "Accept: application/vnd.csirtg.v0" -H "Authorization: Token token=646cc6d029998c702f1a377260e5f6a0" https://csirtg.io/api
 ```
 
 # Schema
@@ -36,11 +36,11 @@ Blank fields are can be included as 'null' or omitted.
 The root endpoint for the API is `/api`.
 
 ```bash
-$ curl https://whiteface.csirtgadgets.com/api
+$ curl https://csirtg.io/api
 {
-  "current_user_url": "https://whiteface.csirtgadgets.com/api/users/:user",
-  "user_feeds_url": "https://whiteface.csirtgadgets.com/api/users/:user/feeds",
-  "user_feed_url": "https://whiteface.csirtgadgets.com/api/users/:user/feeds/:feed"
+  "current_user_url": "https://csirtg.io/api/users/:user",
+  "user_feeds_url": "https://csirtg.io/api/users/:user/feeds",
+  "user_feed_url": "https://csirtg.io/api/users/:user/feeds/:feed"
 }
 ```
 
@@ -63,7 +63,7 @@ description|string|255 characters|String
 For GET requests, any parameters not specified as a segment in the path can be passed as an HTTP query string parameter:
 
 ```bash
-$ curl -H ... -i "https://whiteface.csirtgadgets.com/api/search?q=example.com&limit=5"
+$ curl -H ... -i "https://csirtg.io/api/search?q=example.com&limit=5"
 ```
 
 For POST/PUT requests, parameters not included in the URL should be encoded as JSON with a Content-Type of ‘application/json’:
@@ -74,7 +74,7 @@ $ curl -XPOST -H "Content-Type: application/json" http://whiteface.csirtgadgets.
 
 ## Search
 ```bash
-$ curl https://whiteface.csirtgadgets.com/api/search?q=example.com
+$ curl https://csirtg.io/api/search?q=example.com
 ```
 ```json
 [
@@ -109,7 +109,7 @@ $ curl https://whiteface.csirtgadgets.com/api/search?q=example.com
 ## Feeds
 ### List Feeds
 ```bash
-$ curl https://whiteface.csirtgadgets.com/api/users/wes/feeds
+$ curl https://csirtg.io/api/users/wes/feeds
 ```
 
 ```json
@@ -131,7 +131,7 @@ $ curl https://whiteface.csirtgadgets.com/api/users/wes/feeds
 
 ### Get Feed
 ```bash
-$ curl https://whiteface.csirtgadgets.com/api/users/wes/feeds/scanners
+$ curl https://csirtg.io/api/users/wes/feeds/scanners
 ```
 
 ```json
@@ -228,7 +228,7 @@ $ curl -XPOST -H "Content-Type: application/json" https://whiteface.csirtgadgets
     ],
     "feed": "spyeye",
     "user": "wes",
-    "location": "https://whiteface.csirtgadgets.com/api/users/wes/feeds/spyeye/indicators/50347"
+    "location": "https://csirtg.io/api/users/wes/feeds/spyeye/indicators/50347"
   }
 }
 ```
