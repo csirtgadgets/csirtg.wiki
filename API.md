@@ -53,7 +53,6 @@ application|string|255 characters|Comma separated list of one word tags
 attachment|dict||{ 'data': [base64], 'filename': filename}
 description|string|255 characters|String
 firsttime|datetime||Format: YYYY-MM-DDTHH:MM:SSZ
-indicator|string|255 characters|(ipv4, ipv6, fqdn, url, email, hash)
 lasttime|datetime||Format: YYYY-MM-DDTHH:MM:SSZ or Integer (ie: 3 for "greater than or equal to 3 days ago")
 portlist|string|255 characters|Hyphenated or comma separated list of destination ports
 portlist_src|string|255 characters|Hyphenated or comma separated list of source ports
