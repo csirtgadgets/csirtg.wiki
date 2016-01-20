@@ -49,17 +49,17 @@ Many API methods take optional parameters.
 
 Name|Type|Limit|Description
 ----|----|-----|-----------
-thing|string|255 characters|(ipv4, ipv6, fqdn, url, email)
+application|string|255 characters|Comma separated list of one word tags
+attachment|base64||Used to encode files
+description|string|255 characters|String
+firsttime|datetime||Format: YYYY-MM-DDTHH:MM:SSZ
 itype|string|255 characters|(ipv4, ipv6, fqdn, url, email)
+lasttime|datetime||Format: YYYY-MM-DDTHH:MM:SSZ or Integer (ie: 3 for "greater than or equal to 3 days ago")
 portlist|string|255 characters|Hyphenated or comma separated list of destination ports
 portlist_src|string|255 characters|Hyphenated or comma separated list of source ports
-firsttime|datetime||Format: YYYY-MM-DDTHH:MM:SSZ
-lasttime|datetime||Format: YYYY-MM-DDTHH:MM:SSZ or Integer (ie: 3 for "greater than or equal to 3 days ago")
 protocol|integer||6 or 17
 tags|string|255 characters|Comma separated list of one word tags
-application|string|255 characters|Comma separated list of one word tags
-description|string|255 characters|String
-attachment|base64||Used to encode files
+thing|string|255 characters|(ipv4, ipv6, fqdn, url, email)
 
 For GET requests, any parameters not specified as a segment in the path can be passed as an HTTP query string parameter:
 
