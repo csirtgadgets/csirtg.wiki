@@ -50,7 +50,7 @@ Many API methods take optional parameters.
 Name|Type|Limit|Description
 ----|----|-----|-----------
 application|string|255 characters|Comma separated list of one word tags
-attachment|base64||Used to encode files
+attachment|dict||{ 'data': [base64], 'filename': filename}
 description|string|255 characters|String
 firsttime|datetime||Format: YYYY-MM-DDTHH:MM:SSZ
 itype|string|255 characters|(ipv4, ipv6, fqdn, url, email)
