@@ -13,7 +13,10 @@ _\[1\] (requires user account)_
 
 ### Search
 
-* Search OSINT feeds for an observable: [ipv4, ipv6, fqdn, uri, email]
+* Search public csirtg feeds for indicators (ipv4, ipv6, fqdn, uri, email)
+* Search private csirtg feeds that have enabled public queries
+* Search other private repositories through "integrations"
+* Use Insights to alert on ip's or fqdn's seen in feeds
 * Download search results as a CSV file
 
 ### Create
