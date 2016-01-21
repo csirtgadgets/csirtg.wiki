@@ -31,7 +31,9 @@ Here is a list of things you can create within the Web Interface:
  * Private
   * Query-able - can be queried publicly but not pulled as a feed
   * Make public after 1,2,3,7 days
-* A comment on an observable
+* A comment on an indicator
+* Submit a single indicator to a feed
+* Submit a bulk list of indicators to a feed
 
 # CSIRTG API
 
