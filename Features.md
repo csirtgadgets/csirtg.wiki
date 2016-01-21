@@ -6,7 +6,7 @@ Explore the OSINT data repositories by the following:
 
 * [Tag Cloud](https://csirtg.io/explore) - Browse feeds by tag cloud
 * Feed Name - Browse a [feed](https://csirtg.io/users/csirtgadgets/feeds/port-scanners) by feed name
-* Indicator - View an [indicator](https://csirtg.io/search?q=95.215.9.222) with comments
+* Indicator - View an [indicator](https://csirtg.io/search?q=95.215.9.222) with comments [1]
 * User - Browse feeds by user [1]
 
 _\[1\] (requires user account)_
