@@ -69,7 +69,7 @@ $ curl -H ... -i "https://csirtg.io/api/search?q=example.com&limit=5"
 For POST/PUT requests, parameters not included in the URL should be encoded as JSON with a Content-Type of ‘application/json’:
 
 ```bash
-$ curl -XPOST -H "Content-Type: application/json" http://whiteface.csirtgadgets.com/api/users/wes/feeds/zeus/indicators -d '{"indicator": { "thing": "badsite.com" }, "tags": ["zeus","bot"], "comment": "this will pwn you!" }'
+$ curl -XPOST -H "Content-Type: application/json" https://csirtg.io/api/users/wes/feeds/zeus/indicators -d '{"indicator": { "thing": "badsite.com" }, "tags": ["zeus","bot"], "comment": "this will pwn you!" }'
 ```
 
 ## Search
@@ -171,7 +171,7 @@ $ curl https://csirtg.io/api/users/wes/feeds/scanners
 
 ### Create Feed
 ```bash
-$ curl -XPOST -H "Content-Type: application/json" https://whiteface.csirtgadgets.com/api/users/wes/feeds -d '{"feed": { "name": "spyeye", "description": "spyeye bad" } }'
+$ curl -XPOST -H "Content-Type: application/json" https://csirtg.io/api/users/wes/feeds -d '{"feed": { "name": "spyeye", "description": "spyeye bad" } }'
 ```
 
 ```json
@@ -196,7 +196,7 @@ $ curl -XPOST -H "Content-Type: application/json" https://whiteface.csirtgadgets
 ## Indicators
 ### Create
 ```bash
-$ curl -XPOST -H "Content-Type: application/json" https://whiteface.csirtgadgets.com/api/users/wes/feeds/zeus/indicators -d '{"indicator": { "thing": "badsite.com" }, "tags": ["zeus","bot"], "comment": "this will pwn you!" }'
+$ curl -XPOST -H "Content-Type: application/json" https://csirtg.io/api/users/wes/feeds/zeus/indicators -d '{"indicator": { "thing": "badsite.com" }, "tags": ["zeus","bot"], "comment": "this will pwn you!" }'
 ```
 
 ```json
