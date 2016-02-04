@@ -6,7 +6,7 @@ Explore the OSINT data repositories by the following:
 
 * [Explore](https://csirtg.io/explore)
   * Top Tags, Top Feeds, Top Users, Top Indicators
-* Browse a specific user's feeds ([csirtgadgets](https://csirtg.io/users/csirtgadgets))[1]
+* Browse a specific user's feeds ([csirtgadgets](https://csirtg.io/users/csirtgadgets)) [1]
 * Browse a specific feed ([csirtgadgets/uce-urls](https://csirtg.io/users/csirtgadgets/feeds/uce-urls))
 * Search for an [indicator](https://csirtg.io/search?q=95.215.9.222) with comments [1]
 
