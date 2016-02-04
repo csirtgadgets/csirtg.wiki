@@ -14,11 +14,10 @@ _\[1\] (requires user account)_
 
 ### Search
 
-* Search public csirtg feeds for indicators (ipv4, ipv6, fqdn, uri, email)
+* Search public csirtg feeds for indicators ([ipv4](https://csirtg.io/search?q=95.215.9.222), [ipv6](https://csirtg.io/search?q=2604:a880:800:10::fd:9001), [fqdn](https://csirtg.io/search?q=citykingz.com), [uri](https://csirtg.io/search?q=http://anipix.in/0WI9MA), [email](https://csirtg.io/search?q=compensationoffice331@gmail.com), hash)
 * Search private csirtg feeds that have enabled public queries
-* Search other private repositories through "integrations"
+* Search other threat intelligence API's through "integrations"
 * Use Insights to alert on ip's or fqdn's seen in feeds
-* Download search results as a CSV file
 
 ### Create
 
