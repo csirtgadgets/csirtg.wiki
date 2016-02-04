@@ -39,7 +39,7 @@ Here is a list of things you can create within the Web Interface:
 
 ### Search
 
-* [Search](https://github.com/csirtgadgets/csirtg/wiki/API#search) for an indicator [ipv4, ipv6, fqdn, uri, email]
+* [Search](https://github.com/csirtgadgets/csirtg/wiki/API#search) for an indicator [ipv4, ipv6, fqdn, uri, email, hash]
 
 ### Feed
 
