@@ -49,7 +49,13 @@ Here is a list of things you can create within the Web Interface:
 ### Create
 
 * [Create](https://github.com/csirtgadgets/csirtg/wiki/API#create-feed) a new feed
-* [Create](https://github.com/csirtgadgets/csirtg/wiki/API#create) a new observable
+* [Create](https://github.com/csirtgadgets/csirtg/wiki/API#create) a new indicator
+  * ipv4
+  * ipv6
+  * fqdn
+  * email
+  * hash
+    * with attached file
 
 # Python SDK
 
