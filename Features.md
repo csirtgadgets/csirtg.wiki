@@ -10,14 +10,16 @@ Explore the OSINT data repositories by the following:
 * Browse a specific feed ([csirtgadgets/uce-urls](https://csirtg.io/users/csirtgadgets/feeds/uce-urls))
 * Search for an [indicator](https://csirtg.io/search?q=95.215.9.222) with comments [1]
 
-_\[1\] (requires user account)_
+_\[1\] (requires account)_
 
 ### Search
 
-* Search public csirtg feeds for indicators ([ipv4](https://csirtg.io/search?q=95.215.9.222), [ipv6](https://csirtg.io/search?q=2604:a880:800:10::fd:9001), [fqdn](https://csirtg.io/search?q=citykingz.com), [uri](https://csirtg.io/search?q=http://anipix.in/0WI9MA), [email](https://csirtg.io/search?q=compensationoffice331@gmail.com), [hash](https://csirtg.io/search?q=76211d159723ddfb77b8504dcad222f7f606cc4e))
+* Search public csirtg feeds for indicators ([ipv4](https://csirtg.io/search?q=95.215.9.222), [ipv6](https://csirtg.io/search?q=2604:a880:800:10::fd:9001), [fqdn](https://csirtg.io/search?q=citykingz.com), [uri](https://csirtg.io/search?q=http://anipix.in/0WI9MA), [email](https://csirtg.io/search?q=compensationoffice331@gmail.com), [hash](https://csirtg.io/search?q=76211d159723ddfb77b8504dcad222f7f606cc4e)) [1]
 * Search private csirtg feeds that have enabled public queries
 * Search other threat intelligence API's through "integrations"
 * Use Insights to alert on ip's or fqdn's seen in feeds
+
+_\[1\] (requires account)_
 
 ### Create
 
