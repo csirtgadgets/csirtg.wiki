@@ -2,13 +2,24 @@
 
 This describes the resources that make up the CSIRTG API. If you have any problems or requests please [log an issue](https://github.com/csirtgadgets/csirtgio/issues)
 
-# Rate Limiting
+# Limits
+## Feeds
+### Private
+Users can create 1 private feed
 
-Authenticated you can make up to 500 requests per day.
+### Public
+Users can create up to 10 public feeds
+
+## Indicators
+Users can create up to a total of 250,000 indicators across all feeds globally.
+
+## API Rate Limiting
+
+Authenticated you can make up to 5000 requests per day.
 
 ```bash
-X-Ratelimit-Limit: 500
-X-Ratelimit-Remaining: 499
+X-Ratelimit-Limit: 5000
+X-Ratelimit-Remaining: 4999
 X-Ratelimit-Period: day
 ```
 
