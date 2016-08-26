@@ -24,7 +24,7 @@ X-Ratelimit-Period: day
 ```
 
 # Current SDKs
-The current SDKs can be found [here](https://github.com/csirtgadgets?query=-csirtgsdk).
+The current SDKs can be found [here](https://github.com/csirtgadgets?query=csirtgsdk-).
 
 # Current Version
 By default, all requests receive the **v0** of the API. We encourage you to explicitly request this version via the `Accept` header.
