@@ -2,6 +2,7 @@
 
 1. [Working with the API](API)
 1. [Working with the SDKs](SDKs)
+1. [OSX Automator Integration](Automator)
 
 # Getting Help
 
