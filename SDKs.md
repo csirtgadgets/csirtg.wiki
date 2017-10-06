@@ -2,8 +2,8 @@
 The current SDKs can be found [here](https://github.com/search?q=org%3Acsirtgadgets+csirtgsdk).
 
 1. [Python](SDKs#python)
-1. [Chrome](SDKs#chrome
-1. [Javascript](SDKs#javascript]
+1. [Chrome](SDKs#chrome)
+1. [Javascript](SDKs#javascript)
 
 ## Python
 ```bash
