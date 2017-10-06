@@ -1,5 +1,4 @@
-[CSIRTG](https://csirtg.io) is a service that allows you to easily share and consume feeds of threat intelligence using a RESTful API and JSON. 
-
+# Getting Started
 
 1. [Features](/csirtgadgets/csirtg/wiki/features)
 1. [API](API)
