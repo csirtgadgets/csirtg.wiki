@@ -12,7 +12,7 @@ $ curl -H "$ACCEPT" -H "$AUTH" https://csirtg.io/api/users/csirtgadgets/feeds/po
 ```
 
 # Current Version
-By default, all requests receive the **v0** of the [API](API_v0). We encourage you to explicitly request version `v1` via the `Accept` header as v0 of the API is being deprecated.
+*By default, all requests receive the **v0** of the [API](API_v0). We encourage you to explicitly request version `v1` via the `Accept` header as v0 of the API is being deprecated.*
 
     Accept: application/vnd.csirtg.v1
 
