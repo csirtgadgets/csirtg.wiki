@@ -24,7 +24,8 @@ $ csirtg --user csirtgadgets --feed port-scanners --limit 5
 ```
 
 ## Chrome
-https://chrome.google.com/webstore/detail/csirtg/gbfekmkjpeebiialddabjbaheogmfcle
+Download the extension [here](https://chrome.google.com/webstore/detail/csirtg/gbfekmkjpeebiialddabjbaheogmfcle).
+
 ![](https://user-images.githubusercontent.com/474878/31277604-bd2aadee-aa6f-11e7-8f6b-da1c1a8b8154.png)
 
 ## Javascript
