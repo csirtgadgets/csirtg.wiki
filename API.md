@@ -1,6 +1,6 @@
 # Overview
 
-This describes the resources that make up the CSIRTG API. If you have any problems or requests please [log an issue](https://github.com/csirtgadgets/csirtgio/issues)
+This describes the resources that make up the CSIRTG **VERSION 1** API. If you have any problems or requests please [log an issue](https://github.com/csirtgadgets/csirtgio/issues)
 
 # Example
 ```bash
