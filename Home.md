@@ -19,7 +19,17 @@ These SDKs and HowTo's will help you get integrated into the CSIRTG platform.
 ```
 $ pip install csirtgsdk
 $ export CSIRTG_TOKEN=1234
-$ csirtg --user csirtgadgets --feed uce-urls
+$ csirtg --user csirtgadgets --feed uce-urls --limit 5
++------+------+----------------------------------+----------------------------+----------------------------+-------+----------+----------+----------+--------------+----------------------------------+-----+---------+---------------------------+
+| user | feed |            indicator             |         firsttime          |          lasttime          | count | comments | protocol | portlist |     tags     |           description            |  cc |   asn   |          asn_desc         |
++------+------+----------------------------------+----------------------------+----------------------------+-------+----------+----------+----------+--------------+----------------------------------+-----+---------+---------------------------+
+|      |      | http://www.pandkind.com/?p=vmg.. | 2018-02-09T10:08:44.00000Z | 2018-02-09T10:08:44.00000Z |   1   |          |          |   None   | uce-urls,uce | url parsed out of the message .. | --  | 13335.0 |       CLOUDFLARE INC      |
+|      |      | http://www.pandkind.com/?p=vmg.. | 2018-02-09T10:08:45.00000Z | 2018-02-09T10:08:45.00000Z |   1   |          |          |   None   | uce-urls,uce | url parsed out of the message .. | --  | 13335.0 |       CLOUDFLARE INC      |
+|      |      | http://www.pandkind.com/?p=vmg.. | 2018-02-09T10:08:45.00000Z | 2018-02-09T10:08:45.00000Z |   1   |          |          |   None   | uce-urls,uce | url parsed out of the message .. | --  | 13335.0 |       CLOUDFLARE INC      |
+|      |      |     http://csirtgadgets.org      | 2018-02-09T11:17:11.00000Z | 2018-02-09T11:17:11.00000Z |   1   |          |          |   None   | uce-urls,uce | url parsed out of the message .. | US  | 53831.0 |     SQUARESPACE, INC.     |
+|      |      |     http://aka.ms/weboutlook     | 2017-04-25T18:04:11.00000Z | 2018-02-09T12:19:24.00000Z |   2   |          |          |   None   | uce,uce-urls | url parsed out of the message .. | --  | 16625.0 | AKAMAI TECHNOLOGIES, INC. |
++------+------+----------------------------------+----------------------------+----------------------------+-------+----------+----------+----------+--------------+----------------------------------+-----+---------+---------------------------+
+
 ```
 
 ## What does the data look like?
