@@ -1,11 +1,11 @@
 # Examples
 ## Install
-```
+```bash
 $ pip install csirtgsdk
 $ export CSIRTG_TOKEN=646cc6d029998c702f1a377260e5f6a0
 ```
 ## Table
-```
+```bash
 $ csirtg --user csirtgadgets --feed port-scanners --limit 5
 
 +--------------+---------------+-----------------+-------------------------+-------------------------+-------+----------+----------+----------+--------------+-------------------+-----+---------+--------------------------+
@@ -20,7 +20,7 @@ $ csirtg --user csirtgadgets --feed port-scanners --limit 5
 ```
 
 ## CSV
-```
+```bash
 $ csirtg --user csirtgadgets --feed port-scanners --limit 5 --format csv
 ```
 
