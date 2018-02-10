@@ -2,3 +2,4 @@
 
 * [How do I work with the REST API](REST-API)?
 * [What does the data schema look like?](REST-API#example)
+* [How do I get a CSV feed of the data?](python-sdk#csv)
