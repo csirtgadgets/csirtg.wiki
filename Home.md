@@ -7,7 +7,7 @@ These SDKs and HowTo's will help you get integrated into the CSIRTG platform.
 * [Working with the REST API](REST-API)
 * [Working with the SDKs](SDKs)
 * [OSX Automator](Automator)
-* [Working with the Websockets Firehose](Firehose)
+* [Working with the Firehose](Firehose)
 
 # Getting Help
  * [the FAQ](FAQ) <--- Need Help? Read this first!
