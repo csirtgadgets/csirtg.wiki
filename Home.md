@@ -4,7 +4,7 @@ Welcome to the CSIRTG-EX Software Development Kit!
 
 These SDKs and HowTo's will help you get integrated into the CSIRTG platform.
 
-* [Working with the API](API)
+* [Working with the API](REST-API)
 * [Working with the SDKs](SDKs)
 * [OSX Automator Integration](Automator)
 
