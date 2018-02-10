@@ -14,5 +14,52 @@ These SDKs and HowTo's will help you get integrated into the CSIRTG platform.
  * [Mailing List](https://groups.google.com/forum/#!forum/csirtgx)
  * [Advanced Help](https://csirtg.io/support)
 
-# Before You Dive Straight In
- * Check out the [Where do I start?](Where-do-I-start) Page
+# Where do I start?
+## Install the Python Client
+```
+$ pip install csirtgsdk
+$ export CSIRTG_TOKEN=1234
+$ csirtg --user csirtgadgets --feed uce-urls
+```
+
+## What does the data look like?
+```
+$ export AUTH="Authorization: Token token=646cc6d029998c702f1a377260e5f6a0"
+$ export ACCEPT="Accept: application/vnd.csirtg.v1"
+
+$ curl -H "$ACCEPT" -H "$AUTH" https://csirtg.io/api
+$ curl -H "$ACCEPT" -H "$AUTH" https://csirtg.io/api/users/csirtgadgets/feeds/port-scanners?limit=1
+
+{
+  "name": "port-scanners",
+  "description": "hosts blocked in firewall logs",
+  "updated_at": "2015-11-05 13:57:04 UTC",
+  "created_at": "2015-11-05 13:57:04 UTC",
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "http://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "indicators": [
+    {
+      "id": 9121815,
+      "indicator": "95.208.172.200",
+      "itype": "ipv4",
+      "portlist": "23",
+      "firsttime": "2017-10-06 12:44:03 UTC",
+      "lasttime": "2017-10-06 12:44:03 UTC",
+      "created_at": "2017-10-06 12:44:04 UTC",
+      "updated_at": "2017-10-06 12:44:04 UTC",
+      "description": "iptable drop logs",
+      "count": 1,
+      "asn": 29562,
+      "asn_desc": "KABEL BW",
+      "cc": "DE ",
+      "tags": [
+        "telnet",
+        "scanner"
+      ]
+    }
+  ],
+  "user": "csirtgadgets"
+}
+```
