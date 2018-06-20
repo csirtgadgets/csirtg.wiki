@@ -2,6 +2,14 @@
 
 This describes the resources that make up the CSIRTG **VERSION 1** API. If you have any problems or requests please [log an issue](https://github.com/csirtgadgets/csirtgio/issues)
 
+# Swagger
+
+Want to test drive our [Swaggerized](https://swagger.io) docs? Please send us feedback!
+
+https://csirtg.io/api/docs
+
+![Swagger!](https://user-images.githubusercontent.com/474878/41669424-c45dda8e-747f-11e8-9052-3b65e764f995.png)
+
 # Example
 ```bash
 $ export AUTH="Authorization: Token token=646cc6d029998c702f1a377260e5f6a0"
