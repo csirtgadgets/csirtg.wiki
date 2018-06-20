@@ -10,6 +10,8 @@ https://csirtg.io/api/docs
 
 ![Swagger!](https://user-images.githubusercontent.com/474878/41669424-c45dda8e-747f-11e8-9052-3b65e764f995.png)
 
+![](https://user-images.githubusercontent.com/474878/41669710-6a183eba-7480-11e8-9258-018e65e93703.png)
+
 # Example
 ```bash
 $ export AUTH="Authorization: Token token=646cc6d029998c702f1a377260e5f6a0"
